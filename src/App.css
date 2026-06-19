@@ -1,0 +1,113 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+
+:root {
+  --alert-bg: #2563eb;
+  --alert-text: #fff;
+  --alert-border: #1e4ed8;
+}
+
+
+.alert-custom {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: var(--alert-bg);
+  color: var(--alert-text);
+  padding: 12px 18px;
+  border: 1px solid var(--alert-border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  z-index: 9999;
+  animation: fadeIn 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.project-footer {
+  background-color: #f8f9fa; 
+  color: #6c757d; 
+  padding: 20px 20px;
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid #e9ecef;
+  width: 100%;
+}
+
+.copyright-section p {
+  margin: 4px 0;
+}
+
+.developers-section {
+  margin-top: 12px;
+  font-size: 13px;
+  border-top: 1px dashed #dee2e6;
+  padding-top: 8px;
+}
+
+.team-names {
+  font-weight: 600;
+  color: #1a73e8; /* لون أزرق برمجيات مميز للأسماء، يمكنك تغييره حسب رغبتك */
+}
+
+/* دعم الوضع الليلي ليتماشى مع الـ DarkModeProvider عندك */
+.dark-mode .project-footer {
+  background-color: #1a1a1a;
+  color: #b0b0b0;
+  border-top: 1px solid #333;
+}
+.dark-mode .developers-section {
+  border-top: 1px dashed #333;
+}
+.dark-mode .team-names {
+  color: #8ab4f8; /* لون أزرق فاتح يناسب الوضع الليلي */
+}
